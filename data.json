@@ -1,0 +1,10 @@
+{
+  "students": [
+    { "id": 1, "name": "Huzaifah", "class": "8B", "attendance": "92%", "fees": "Paid" },
+    { "id": 2, "name": "Ali", "class": "9A", "attendance": "85%", "fees": "Unpaid" }
+  ],
+  "teachers": [
+    { "id": 1, "name": "Ahmad", "subject": "Math" },
+    { "id": 2, "name": "Sara", "subject": "Science" }
+  ]
+}
